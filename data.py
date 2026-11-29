@@ -1,5 +1,5 @@
 # Cada nombre reúne una descripción con ejemplo y sus alias de búsqueda.
-_catalog = {
+catalog = {
     # Funciones y tipos
     "print": ("Imprimir en la terminal <print('Hola mundo')>", ("imprimir", "mostrar")),
     "input": ("Leer texto del usuario <input('Nombre: ')>", ("pedir", "solicitar")),
@@ -38,8 +38,8 @@ _catalog = {
 
     # Métodos de listas
     "append": ("Agregar un elemento al final <lista = [1, 2]; lista.append(3) deja [1, 2, 3]>", ("agregar", "añadir")),
-    "pop": ("Eliminar y devolver un elemento por índice (el último por defecto) <[1, 2, 3].pop() => 3>", ("eliminar", "quitar")),
-    "remove": ("Eliminar la primera aparición de un valor <lista = [1, 2, 2]; lista.remove(2) deja [1, 2]>", ("eliminar", "quitar")),
+    "pop": ("Eliminar y devolver un elemento por índice (el último por defecto) <[1, 2, 3].pop() => 3>", ("eliminar", "quitar", "borrar")),
+    "remove": ("Eliminar la primera aparición de un valor <lista = [1, 2, 2]; lista.remove(2) deja [1, 2]>", ("eliminar", "quitar", "borrar")),
     "sort": ("Ordenar la lista en el lugar <lista = [3, 1, 2]; lista.sort() deja [1, 2, 3]>", ("ordenar",)),
     "extend": ("Agregar todos los elementos de un iterable <lista = [1]; lista.extend([2, 3]) deja [1, 2, 3]>", ("extender",)),
     "insert": ("Insertar en una posición <lista = [1, 3]; lista.insert(1, 2) deja [1, 2, 3]>", ("insertar",)),
@@ -58,16 +58,4 @@ _catalog = {
     "union": ("Obtener todos los elementos de dos conjuntos <{1, 2}.union({2, 3}) => {1, 2, 3}>", ("unión", "union")),
     "intersection": ("Obtener elementos en común <{1, 2}.intersection({2, 3}) => {2}>", ("intersección", "interseccion")),
     "difference": ("Obtener los elementos exclusivos del primer conjunto <{1, 2}.difference({2, 3}) => {1}>", ("diferencia",)),
-}
-
-methods = {name: description for name, (description, _) in _catalog.items()}
-
-_suggestions_by_alias = {}
-for name, (_, aliases) in _catalog.items():
-    for alias in aliases:
-        _suggestions_by_alias.setdefault(alias, []).append(f"{name}()")
-
-search = {
-    alias: " o ".join(suggestions)
-    for alias, suggestions in _suggestions_by_alias.items()
 }

@@ -12,7 +12,7 @@ No mucho, excepto buscar methodos de python en específico (Indica brevemente qu
   
 ## Estado del proyecto
 
-* [x] Aun se encuentra en desarrollo, el objetivo es hacer algo mas complejo, agregar AI en el código para tipo una guía para principiantes en python.
+* [x] Aun se encuentra en desarrollo, el objetivo es hacer algo mas complejo, agregar AI en el código para tipo una guía para aprender python.
 
 ## Yo
 
