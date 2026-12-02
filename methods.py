@@ -2,12 +2,12 @@ from data import catalog
 
 
 def get_method(tip, metd):
-    if tip not in ("-s", "-m"):
+    if tip not in ("-b", "-e", "buscar", "explicar"):
         return "Comando no válido, usar '-s' o '-m'"
-    elif tip == "-m" and metd in catalog:
+    elif tip in ("-e", "explicar") and metd in catalog:
         description = catalog[metd][0]
         return  description
-    elif tip == "-s":
+    elif tip in ("-b", "buscar"):
         key_coincide = []
         for key_methodo, tuple_submet in catalog.items():
             for submet in tuple_submet:
