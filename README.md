@@ -56,8 +56,41 @@ Type the method you want to search for and press Enter.
 
 **Still under development!**
 
-## About me
+## Installation
 
-**Yerson Cabrera** – [GitHub](https://github.com/The-DigitalFarmer)
+### Requirements
+- Python 3.15 or newer.
 
-Just a guy learning Python and building things along the way.
+### Clone the repository
+
+```bash
+git clone https://github.com/The-DigitalFarmer/methods-py.git
+cd python-methods
+```
+
+### Create and activate a virtual environment
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+On Windows:
+
+```powershell
+.venv\Scripts\activate
+```
+
+### Install the application
+
+```bash
+python -m pip install .
+```
+
+### Run it
+
+```bash
+pymethod
+```
+
+Enjoy exploring Python methods!
