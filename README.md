@@ -20,19 +20,48 @@ But damn it, I'm learning!
 
 ## Installation
 
-Make sure you have Python installed.
+### Requirements
 
-Install the application using pip:
+- Python 3.15 or newer.
+- Git.
+- pipx (recommended).
+
+### Clone the repository
 
 ```bash
-pip install .
+git clone https://github.com/The-DigitalFarmer/methods-py.git
+cd methods-py
 ```
 
-Or, if you prefer an isolated installation, use pipx:
+### Install with pipx (recommended)
+
+Using pipx installs the application in an isolated environment and makes the `pymethod` command available directly from your terminal.
 
 ```bash
 pipx install .
 ```
+
+If this is your first time using pipx, make sure its executable directory is added to your PATH:
+
+```bash
+pipx ensurepath
+```
+
+Restart your terminal, then run:
+
+```bash
+pymethod
+```
+
+### Alternative: Install with pip
+
+You can also install the application using pip:
+
+```bash
+python -m pip install .
+```
+
+If you use this method, activate the environment where you installed it before running `pymethod`.
 
 ## Usage
 
@@ -43,6 +72,8 @@ pymethod
 ```
 
 Type the method you want to search for and press Enter.
+
+Enjoy exploring Python methods!
 
 ## Project status
 
@@ -56,41 +87,6 @@ Type the method you want to search for and press Enter.
 
 **Still under development!**
 
-## Installation
+---
 
-### Requirements
-- Python 3.15 or newer.
-
-### Clone the repository
-
-```bash
-git clone https://github.com/The-DigitalFarmer/methods-py.git
-cd python-methods
-```
-
-### Create and activate a virtual environment
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-On Windows:
-
-```powershell
-.venv\Scripts\activate
-```
-
-### Install the application
-
-```bash
-python -m pip install .
-```
-
-### Run it
-
-```bash
-pymethod
-```
-
-Enjoy exploring Python methods!
+Made with Python, curiosity, and a questionable amount of free time. 🐍
