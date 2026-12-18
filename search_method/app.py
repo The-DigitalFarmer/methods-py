@@ -1,0 +1,39 @@
+from textual.app import App
+from textual.widgets import Footer, Header, Input, Label, ListItem, ListView
+
+from .search import get_method
+
+
+def main():
+    app = TodoApp()
+    app.run()
+
+class TodoApp(App):
+    TITLE = "Python Methods"
+
+    SUB_TITLE = "Search for a method or alias"
+
+    CSS = """
+    Input { border: round teal; }
+    ListItem { padding: 0 2; }
+    """
+    BINDINGS = (("ctrl+t", "done", "Done"),)
+
+    def compose(self):
+        yield Header()
+        yield Input(placeholder="what method are you going to look for?")
+        yield ListView()
+        yield Footer()
+
+    def on_input_submitted(self, event):
+        self.query_one(ListView).append(ListItem(Label(get_method(event.value))))
+        event.input.clear()
+
+    def action_done(self):
+        todos = self.query_one(ListView)
+        if todos.highlighted_child:
+            todos.highlighted_child.remove()
+
+
+if __name__ == "__main__":
+    main()
